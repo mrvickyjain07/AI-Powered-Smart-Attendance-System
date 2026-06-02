@@ -1,0 +1,1 @@
+SELECT * FROM wit_faculty_db.faculty;
